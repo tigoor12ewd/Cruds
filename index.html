@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- File Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+
+    <!-- File Css -->
+    <link rel="stylesheet" href="css/master.css">
+    <title>CRUDS</title>
+</head>
+<body>
+    <!-- Start Cruds -->
+    <div class="container bg-white w-75 m-auto shadow  my-5 p-3">
+        <!-- Title -->
+        <h1 class="text text-center mb-5">Data Management System</h1>
+        <!-- Start Input Form -->
+        <div id="form" class="w-60 m-4">
+            <!-- Start Input Title -->
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="productName" placeholder="">
+                <label for="productName">Title</label>
+            </div>
+            <!-- End Input Title -->
+
+            <!-- Start Input Price -->
+            <div class="form-floating mb-3">
+                <input type="number" class="form-control" id="productPrice" placeholder="">
+                <label for="productPrice">Price</label>
+            </div>
+            <!-- End Input Price -->
+
+            <!-- Start Input Category -->
+            <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="productCategory" placeholder="Category">
+            <label for="productCategory">Category</label>
+           </div>
+            <!-- End Input Category -->
+
+             <!-- Start Input Description -->
+            <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="productDescription" placeholder="Description">
+            <label for="productDescription">Description</label>
+        </div>
+        <!-- End Input Description -->
+
+         <!-- Start Input File -->
+        <div class="mb-3 form-floating">
+            <input class="form-control" type="file" id="productFile">
+        </div>
+        <!-- End Input File -->
+
+         <!-- Start Button -->
+         <div class="btns d-flex justify-content-between m flex-wrap">
+             <button type="submit" id="addProductBtn" onclick="createProduct()" class="btn btn-primary">Add product</button>
+             <button class=" active" type="reset">Clear</button>
+            </div>
+            <!-- End Button -->
+
+             <!--  Start Input Search -->
+            <div class="form-floating my-3">
+                <input type="search" class="form-control rounded-pill" id="productSearch" placeholder="Search">
+                <label for="productSearch" class="search"><i class=" px-4 fa-solid fa-magnifying-glass"></i>Search</label>
+            </div>
+             <!--  End Input Search -->
+
+        </div>
+        <!-- End Input Form -->
+    </div>
+
+    <!-- Start Cards -->
+    <div class="cards w-75 mx-auto " id="showData">
+    
+    </div>
+    <!-- End Cards -->
+
+    <!-- End Cruds -->
+
+    <!-- File Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- File JS -->
+     <script src="js/mian.js"></script>
+</body>
+</html>

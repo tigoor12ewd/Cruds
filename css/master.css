@@ -1,0 +1,35 @@
+/* Container */
+.container {
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+/* Title Color */
+.text {
+    color: #0d6efd;
+    opacity: 0.8;
+}
+/* Button Active */
+.active {
+    border: none;
+    outline: none;
+    padding: 8px 30px;
+    background-color: #0d6efd;
+    color: #fff;
+    border-top-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    transition: 0.5s;
+    font-size: 17px;
+   
+}
+.active:hover {
+    background-color: #fff;
+    color: #333;
+    letter-spacing: 1.1px;
+}
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
